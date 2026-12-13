@@ -11,6 +11,8 @@ node_modules
 dist
 dist-ssr
 *.local
+/public/music/
+*.mp3
 
 # Editor directories and files
 .vscode/*
@@ -48,3 +50,11 @@ HISTORY_REBUILD.txt
 *.h5
 *.keras
 *.model
+*.bin
+*.ggml
+*.weights
+*.params
+*.pkl
+*.pickle
+*.joblib
+.cache/huggingface/
